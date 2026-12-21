@@ -4,7 +4,7 @@
 <link rel="canonical" href="https://bender1011001.github.io/nissan-maxima-a56-z89-ecu/"><link rel="icon" href="ecu.svg"><meta name="theme-color" content="#102527">
 <meta property="og:type" content="article"><meta property="og:title" content="2007 Nissan Maxima ECU teardown | Hitachi A56-Z89 Z0C UJ"><meta property="og:description" content="Identify and open the 2007 Maxima ECM. Explore board photos, the 93C66SA EEPROM, a blown fuse after coil trouble and the transmission ground repair."><meta property="og:url" content="https://bender1011001.github.io/nissan-maxima-a56-z89-ecu/"><meta property="og:image" content="https://bender1011001.github.io/nissan-maxima-a56-z89-ecu/photos/maxima-a56-z89-board.webp">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "2007 Nissan Maxima ECU teardown | Hitachi A56-Z89 Z0C UJ", "description": "Identify and open the 2007 Maxima ECM. Explore board photos, the 93C66SA EEPROM, a blown fuse after coil trouble and the transmission ground repair.", "url": "https://bender1011001.github.io/nissan-maxima-a56-z89-ecu/", "image": "https://bender1011001.github.io/nissan-maxima-a56-z89-ecu/photos/maxima-a56-z89-board.webp", "dateModified": "2026-12-21", "author": {"@type": "Person", "name": "Bender1011001", "url": "https://github.com/Bender1011001"}}</script>
-<link rel="stylesheet" href="guide.css"><script defer src="photos.js"></script></head>
+<link rel="stylesheet" href="guide.css?v=2"><script defer src="photos.js"></script></head>
 <body><header><div class="wrap"><a class="brand" href="./"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="#d4f672" stroke-width="2" aria-hidden="true"><rect x="6" y="6" width="20" height="20" rx="4" fill="#102527"/><path d="M11 1v5m5-5v5m5-5v5M11 26v5m5-5v5m5-5v5M1 11h5m-5 5h5m-5 5h5m20-10h5m-5 5h5m-5 5h5M11 20l4-9h6l-4 9z"/></svg>ECU Field Guide</a>
 <nav class="nav" aria-label="Main"><a href="./#open">Teardown</a><a href="maxima-ignition-coil-ecm-fuse-no-start.html">Diagnostics</a><a href="https://github.com/Bender1011001/nissan-maxima-a56-z89-ecu">GitHub ↗</a></nav></div></header>
 <main>
@@ -17,7 +17,7 @@
 <a class="pin" href="#part-2" style="--x:57.2%;--y:36.8%" aria-label="View CSI 93C66SA">2</a>
 <a class="pin" href="#part-3" style="--x:32.4%;--y:12.6%" aria-label="View 789101A">3</a>
 <a class="pin" href="#part-4" style="--x:73%;--y:29.2%" aria-label="View ST package">4</a>
-<a class="pin" href="#part-5" style="--x:22.5%;--y:53%" aria-label="View L9302">5</a>
+<a class="pin" href="#part-5" style="--x:21.6%;--y:53%" aria-label="View L9302">5</a>
 <a class="pin" href="#part-6" style="--x:23%;--y:70%" aria-label="View SC900661DH">6</a>
 <a class="pin" href="#part-7" style="--x:31%;--y:54%" aria-label="View C451G">7</a>
 <a class="pin" href="#part-8" style="--x:48.6%;--y:59%" aria-label="View Stacked pair">8</a>
@@ -49,16 +49,19 @@
 <li id="part-8" class=""><a href="photos/component-359.webp"><img loading="lazy" src="photos/component-359.webp" alt="Stacked pair — Two devices below C467." style="--pos:54%"><b><span>08</span>Stacked pair</b><small>Two devices below C467.</small></a></li>
 <li id="part-9" class=""><a href="photos/component-357.webp"><img loading="lazy" src="photos/component-357.webp" alt="Bosch 30533 — Side-by-side 24-lead packages." style="--pos:46%"><b><span>09</span>Bosch 30533</b><small>Side-by-side 24-lead packages.</small></a></li>
 </ol>
+<div class="copy"><h3>What changed on the replacement board</h3>
+<p>I desoldered the original <a href="#part-2">93C66SA EEPROM</a> and soldered it onto the donor board in place of its chip. The close-up shows the package marking. Use the full board photo for orientation.</p>
+<p>On the vehicle, the owner replaced the corroded ground cable before installing the ECU. <a href="#outcome">See how the car ran after both repairs.</a></p></div>
 <div class="note"><strong>2005 and 2007 board layouts</strong><br>The K-Suite 2.25 diagram for a 2005 Maxima showed four bridge locations that could not be matched to this 2007 board. No connections were bridged and no K-TAG read was attempted. Compatibility remains unverified.</div></section>
 <section id="test" class="split"><div><div class="num">04 / Reassembly</div><h2>Seal the connector and refit the bracket</h2></div><div class="copy"><p>Inspect the solder joints under magnification. Check for lifted leads, bridges and loose metal. Dry-fit the lid after removing loose sealant from the mating surfaces.</p>
 <p>Follow the original seal path with a compatible, electronics-safe neutral-cure RTV. Keep sealant off the contacts and screw holes. Start the screws by hand and tighten evenly in a cross pattern. Follow the product’s cure time. The red bead shows placement only.</p></div>
 <div class="grid trio" style="grid-column:1/-1"><figure class=""><a href="photos/connector-silicone.webp"><img loading="lazy" src="photos/connector-silicone.webp" alt="Fresh silicone — Connector seam before closing the lid."></a><figcaption><b>Fresh silicone</b>Connector seam before closing the lid.</figcaption></figure><figure class="bracket"><a href="photos/bracket-label-side.webp"><img loading="lazy" src="photos/bracket-label-side.webp" alt="Label side — The plate spans the stamped lid."></a><figcaption><b>Label side</b>The plate spans the stamped lid.</figcaption></figure><figure class="bracket"><a href="photos/bracket-finned-side.webp"><img loading="lazy" src="photos/bracket-finned-side.webp" alt="Finned side — Three fasteners hold the bracket."></a><figcaption><b>Finned side</b>Three fasteners hold the bracket.</figcaption></figure></div></section>
 <section id="outcome" class="split"><div><div class="num">05 / Owner report</div><h2>Back on the road</h2><p>21 December 2026</p></div><div class="copy">
 <p>The owner reported that replacing an ignition coil stopped the ECM fuse from blowing. The fans came on immediately and the engine still would not start.</p>
-<p>The repair included transferring the original eight-pin chip to a replacement ECU. The owner also reported heavy corrosion at the transmission end of the negative battery cable. The cable was replaced and the battery and ground connections cleaned before ECU installation.</p>
-<p><b>The Maxima started normally and the owner drove it to work.</b> The combined repair restored operation. The individual cause of the no-start remains unresolved.</p>
-<p>The key worked for that trip. No separate programming was reported. There was no post-repair VIN readback or fault-code scan available. The <a href="https://www.onsemi.com/download/data-sheet/pdf/cat93c66-d.pdf">93C66 EEPROM</a> holds 512 bytes. The drive alone cannot establish which data it stores.</p>
+<p>The owner found heavy corrosion at the transmission end of the negative battery cable. The cable was replaced and the battery and ground connections cleaned before the replacement ECU with the original EEPROM went in.</p>
+<p><b>The Maxima started normally and the owner drove it to work.</b> The cable and ECU were changed before the same test, so the drive can’t isolate the cause of the no-start.</p>
+<p>The car accepted the key without any reported key programming. There was no post-repair VIN readback or fault-code scan available. The <a href="https://www.onsemi.com/download/data-sheet/pdf/cat93c66-d.pdf">93C66 EEPROM</a> holds 512 bytes. The drive alone cannot establish which data it stores.</p>
 <a href="Maxima-ECU-Field-Guide.pdf">Open the 12-page illustrated field guide ↓</a></div></section></div></main>
 <footer><div class="wrap"><span>Independent repair notes · 21 Dec 2026<br>Bench work and photography by <a href="https://github.com/Bender1011001">Bender1011001</a>. AI assisted with research and editing.</span>
-<a href="https://github.com/Bender1011001/nissan-maxima-a56-z89-ecu/issues">Report a correction ↗</a></div></footer>
+<nav aria-label="Resources"><a href="sitemap.xml">Sitemap</a><a href="https://github.com/Bender1011001/nissan-maxima-a56-z89-ecu/issues">Report a correction ↗</a></nav></div></footer>
 <dialog aria-label="Photo detail"><img alt=""><div><b></b><a>Full resolution ↗</a><button type="button">Close ×</button></div></dialog></body></html>

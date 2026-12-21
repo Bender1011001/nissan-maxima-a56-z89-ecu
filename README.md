@@ -8,7 +8,7 @@
 
 **The Maxima is back in service. The owner drove it to work.**
 
-The owner reported heavy corrosion at the transmission end of the negative battery cable. The cable was replaced and all battery and ground connections were cleaned. The repaired ECU was then installed. The owner reported normal key-on behavior, a normal start and a successful drive to work.
+I transferred the original [93C66SA EEPROM](docs/photos/93c66sa.webp) to the donor ECU and resealed the connector seam. The owner reported heavy corrosion at the transmission end of the negative battery cable. The cable was replaced and all battery and ground connections were cleaned. The repaired ECU was then installed. The owner reported normal key-on behavior, a normal start and a successful drive to work.
 
 The drive demonstrates that the replacement ECU operated in the vehicle and the key was accepted. No separate key programming was reported. The repairs were tested together, so the original cause remains unresolved. No scan was supplied to verify the ECM-reported VIN or remaining codes. The exact contents of the EEPROM remain unknown.
 
@@ -27,7 +27,7 @@ The drive demonstrates that the replacement ECU operated in the vehicle and the 
 
 - **Cooling fans and lost communication.** [PG-18–19](https://www.nicoclub.com/service-manual?fsm_download=Maxima%2F2007%2Fpg.pdf#page=18) describes high speed in IPDM fail-safe with ignition on. Check ECM supply and grounds using [EC-148–156](https://boredmder.com/FSMs/Nissan/Maxima/2007/EC.pdf#page=148) before condemning the module.
 - **Negative cable and coil damage.** [NTB06-075](https://www.nissan-techinfo.com/asistgc_1/diskdocs/1/R/V/1RV2.PDF#page=3) shows a broken transmission-end cable. It lists 2004–06 Maximas. The bulletin does not list the 2007 Maxima.
-- **K-TAG 2.25.** The 2005 Maxima diagram did not match the four locations on this board. No read attempted.
+- **K-TAG 2.25.** The four bridge locations in the 2005 Maxima diagram could not be matched to this 2007 board. No read was attempted.
 - **Opening the ECU.** Four screws with [blue threadlocker](docs/photos/cover-screws.webp) and [connector silicone](docs/photos/connector-seal.webp) retain the lid.
 - **EEPROM.** [CSI 93C66SA](docs/photos/93c66sa.webp) above C312. Its vehicle-specific contents remain unverified.
 
