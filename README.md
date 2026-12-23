@@ -1,18 +1,18 @@
-# 2007 Nissan Maxima ECU teardown | Hitachi A56-Z89 Z0C UJ
+# 2007 Nissan Maxima ECU teardown
 
-2007 Nissan Maxima A34, 3.5L VQ35DE. Case label **A56-Z89 Z0C 6915 / UJ** (A56Z89Z0C). PCB **HU A56-001 ZZ8**.
+Replacing an ignition coil stopped the reported fuse failures. The fans came on immediately and the 3.5 L Maxima still would not start. This case study follows the symptoms, the Hitachi ECU teardown and the car's return to service. The [interactive board map](https://bender1011001.github.io/nissan-maxima-a56-z89-ecu/) links nine numbered components to close-up photos.
 
-[Read the teardown](https://bender1011001.github.io/nissan-maxima-a56-z89-ecu/) · [Ignition coil, blown ECM fuse and no-start](https://bender1011001.github.io/nissan-maxima-a56-z89-ecu/maxima-ignition-coil-ecm-fuse-no-start.html)
+[Diagnostic timeline](https://bender1011001.github.io/nissan-maxima-a56-z89-ecu/maxima-ignition-coil-ecm-fuse-no-start.html) · [Illustrated field guide (PDF)](docs/Maxima-ECU-Field-Guide.pdf) · [Full-resolution board](docs/photos/maxima-a56-z89-board.webp) · [Case label](docs/photos/hitachi-uj-label.webp)
 
-[Download the illustrated ECU field guide](docs/Maxima-ECU-Field-Guide.pdf) · [Full-resolution board photo](docs/photos/maxima-a56-z89-board.webp) · [Case label](docs/photos/hitachi-uj-label.webp)
+![Component side of the Hitachi ECU with connectors along the lower edge](docs/photos/maxima-a56-z89-board.webp)
 
-**The Maxima is back in service. The owner drove it to work.**
+**Vehicle** · 2007 Maxima A34, VQ35DE  **Case** · Hitachi A56-Z89 Z0C 6915 / UJ (A56Z89Z0C)  **PCB** · HU A56-001 ZZ8
 
-I transferred the original [93C66SA EEPROM](docs/photos/93c66sa.webp) to the donor ECU and resealed the connector seam. The owner reported heavy corrosion at the transmission end of the negative battery cable. The cable was replaced and all battery and ground connections were cleaned. The repaired ECU was then installed. The owner reported normal key-on behavior, a normal start and a successful drive to work.
+## What the repair established
 
-The drive demonstrates that the replacement ECU operated in the vehicle and the key was accepted. No separate key programming was reported. The repairs were tested together, so the original cause remains unresolved. No scan was supplied to verify the ECM-reported VIN or remaining codes. The exact contents of the EEPROM remain unknown.
+I transferred the original [93C66SA EEPROM](docs/photos/93c66sa.webp) to a donor ECU and resealed the connector seam. The owner reported heavy corrosion at the transmission end of the negative battery cable. The cable was replaced and the battery and ground connections were cleaned before the donor ECU went in.
 
-![Nissan Maxima Hitachi A56-Z89 ECU board](docs/photos/maxima-a56-z89-board.webp)
+The owner reported normal key-on behavior, a normal start and a successful drive to work. The car accepted the key without any reported reprogramming. **The repairs were tested together, so the original cause remains unresolved.** No scan was supplied to check the ECM-reported VIN or remaining codes. The EEPROM contents were never verified.
 
 ## Quick reference
 
