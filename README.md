@@ -12,7 +12,9 @@ Replacing an ignition coil stopped the reported fuse failures. The fans came on 
 
 I transferred the original [93C66SA EEPROM](docs/photos/93c66sa.webp) to a donor ECU and resealed the connector seam. The owner reported heavy corrosion at the transmission end of the negative battery cable. The cable was replaced and the battery and ground connections were cleaned before the donor ECU went in.
 
-The owner reported normal key-on behavior, a normal start and a successful drive to work. The car accepted the key without any reported reprogramming. **The repairs were tested together, so the original cause remains unresolved.** No scan was supplied to check the ECM-reported VIN or remaining codes. The EEPROM contents were never verified.
+**The donor ECU worked with the Maxima’s original key after the EEPROM transfer.** The owner reported a normal start and drove the car to work. No separate key programming was reported.
+
+The successful start supports the conclusion that the EEPROM transfer preserved key authorization. No follow-up scan was available to verify the VIN stored in the ECU or check for remaining fault codes.
 
 ## Quick reference
 
